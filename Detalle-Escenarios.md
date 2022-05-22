@@ -1,4 +1,41 @@
-### Detalle Escenarios
+## Detalle Escenarios
+
+### Escenarios con datos A Priori
+
+- SC01 - Create tag with all correct fields
+- SC02 - Create tag without name
+- SC03 - Create tag without color
+- SC04 - Create tag without slug
+- SC05 - Create tag without description
+- SC06 - Create tag without meta title
+- SC07 - Create tag without meta description
+- SC08 - Create tag without meta url
+- SC09 - Create tag without twitter title
+- SC10 - Create tag without twitter description
+- SC11 - Create tag without facebook title
+- SC12 - Create tag without facebook description
+- SC13 - Create tag with long name
+- SC14 - Create tag with wrong color
+- SC15 - Create tag with long slug
+- SC16 - Create tag with long description
+- SC17 - Create tag with long meta title
+- SC18 - Create tag with long meta description
+- SC19 - Create tag with wrong meta url
+- SC20 - Create tag with long twitter title
+- SC21 - Create tag with long twitter description
+- SC22 - Create tag with long facebook title
+- SC23 - Create tag with long facebook description
+- SC24 - Create tag with short form color
+- SC25 - Create tag with chinese name
+- SC26 - Create tag with chinese slug
+- SC27 - Create tag with chinese description
+- SC28 - Create tag with chinese meta title
+- SC29 - Create tag with chinese meta description
+- SC30 - Create tag with chinese meta url
+- SC31 - Create tag with chinese twitter title
+- SC32 - Create tag with chinese twitter description
+- SC33 - Create tag with chinese facebook title
+- SC34 - Create tag with chinese facebook description
 
 <table>
   <tr>
