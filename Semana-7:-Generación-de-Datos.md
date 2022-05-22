@@ -1,6 +1,3 @@
-### Semana 7: Generación de Datos
-
-
 ### Detalle Escenarios
 
 <table>
