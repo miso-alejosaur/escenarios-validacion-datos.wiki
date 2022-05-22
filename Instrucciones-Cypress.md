@@ -1,4 +1,4 @@
-Pruebas con Cypress
+# Pruebas con Cypress
 
 Se utilizó la versión **4.44.0** de Ghost desde su versión dockerizada visible desde el puerto 3002 (http://localhost:3002/ghost).
 
