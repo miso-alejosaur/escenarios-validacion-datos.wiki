@@ -67,6 +67,25 @@
 - SC63 - Create Bio with symbols in profile
 - SC64 - Create Bio with long description in profile
 
+### Escenarios con datos Aleatorios
+
+- create member  with all correct fields
+- create member  without name
+- create member  with Long name
+- create member with Max long name 
+- create member  Over max long name
+- create member Very short name
+- create member without email
+- create member Very long email
+- create member Short email
+- create member Invalid email
+- create member without note
+- create member  Long note (near frontier )
+- create member Long note (over frontier)
+- create member without label 
+- create member Long label (over frontier )
+- create member Long label (near frontier )
+
 
 
 <!--<table>
