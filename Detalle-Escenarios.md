@@ -67,7 +67,9 @@
 - SC63 - Create Bio with symbols in profile
 - SC64 - Create Bio with long description in profile
 
-<table>
+
+
+<!--<table>
   <tr>
     <th>Funcionalidad</th>
     <th>Estrategia</th> 
@@ -86,4 +88,4 @@
     <td>...</td>
     <td>...</td>
   </tr>
-</table>
+</table>-->
