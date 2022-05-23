@@ -86,12 +86,13 @@
 - SC79 - create member Very long email
 - SC80 - create member Short email
 - SC81 - create member Invalid email
-- SC82 - create member without note
-- SC83 - create member  Long note (near frontier )
-- SC84 - create member Long note (over frontier)
-- SC85 - create member without label 
-- SC86 - create member Long label (over frontier )
-- SC87 - create member Long label (near frontier )
+- SC82 - create member emoji email
+- SC83 - create member without note
+- SC84 - create member  Long note (near frontier )
+- SC85 - create member Long note (over frontier)
+- SC86 - create member without label 
+- SC87 - create member Long label (over frontier )
+- SC88 - create member Long label (near frontier )
 
 
 
