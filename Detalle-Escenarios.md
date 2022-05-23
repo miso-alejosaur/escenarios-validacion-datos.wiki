@@ -36,6 +36,9 @@
 - SC32 - Create tag with chinese twitter description
 - SC33 - Create tag with chinese facebook title
 - SC34 - Create tag with chinese facebook description
+
+### Escenarios con Pool de datos (pseudo)aleatorio
+
 - SC35 - Login to ghost with the correct password and username
 - SC36 - Login to ghost with empty password
 - SC37 - Login to ghost with empty username
