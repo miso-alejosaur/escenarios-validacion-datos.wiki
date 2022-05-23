@@ -51,21 +51,21 @@
 - SC47 - Profile
 - SC48 - Profile
 - SC49 - Profile
-- SC50 - Profile
-- SC51 - Profile
-- SC52 - Profile
-- SC53 - Profile
-- SC54 - Profile
-- SC55 - Profile
-- SC56 - Profile
-- SC57 - Profile
-- SC58 - Profile
-- SC59 - Profile
-- SC60 - Create twitter username with paragraph text in profile
-- SC61 - Create twitter username with long text in profile
-- SC62 - Create twitter username with emojis in profile
-- SC63 - Create bio with emojis in profile
-- SC64 - Create bio with long description in profile
+- SC50 - Create Website with numbers in profile
+- SC51 - Create Website with emojis in profile
+- SC52 - Create Website with paragraph text in profile
+- SC53 - Create Facebook username with numbers in profile
+- SC54 - Create Facebook username with emojis in profile
+- SC55 - Create Facebook username with paragraph text in profile
+- SC56 - Create Facebook username with long text in profile
+- SC57 - Create Facebook username with symbol in profile
+- SC58 - Create Twitter username with numbers in profile
+- SC59 - Create Twitter username with emojis in profile
+- SC60 - Create Twitter username with paragraph text in profile
+- SC61 - Create Twitter username with long text in profile
+- SC62 - Create Twitter username with symbol in profile
+- SC63 - Create Bio with symbols in profile
+- SC64 - Create Bio with long description in profile
 
 <table>
   <tr>
