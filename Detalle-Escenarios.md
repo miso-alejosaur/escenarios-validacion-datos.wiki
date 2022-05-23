@@ -37,13 +37,32 @@
 - SC33 - Create tag with chinese facebook title
 - SC34 - Create tag with chinese facebook description
 
-### Escenarios con Pool de datos (pseudo)aleatorio
+### Escenarios con datos A Priori - Profile
+- SC65 - Create Slug with long text in profile
+- SC66 - Create Slug with short text in profile
+- SC67 - Create Slug with symbol in profile
+- SC68 - Create Slug with paragraph text in profile
+- SC69 - Create Slug with emojis in profile
+- SC70 - Create Slug with numbers in profile
+- SC71 - Create Slug with email in profile
+
+### Escenarios con datos A Priori - Post
+
+- SC89 - Create Post untitled
+- SC90 - Create Post with title
+- SC91 - Create Post with title and text
+- SC92 - Create Post with title base64
+
+
+### Escenarios con Pool de datos (pseudo)aleatorio Login
 
 - SC35 - Login to ghost with the correct password and username
 - SC36 - Login to ghost with empty password
 - SC37 - Login to ghost with empty username
 - SC38 - Login to ghost with the incorrect password and username
 - SC39 - Login to ghost with empty password and username
+
+### Escenarios con Pool de datos (pseudo)aleatorio profile
 - SC40 - Create Name user random in profile
 - SC41 - Create empty Name user in profile
 - SC42 - Create Name user with numbers in profile
@@ -69,17 +88,7 @@
 - SC62 - Create Twitter username with symbol in profile
 - SC63 - Create Bio with symbols in profile
 - SC64 - Create Bio with long description in profile
-- SC65 - Create Slug with long text in profile
-- SC66 - Create Slug with short text in profile
-- SC67 - Create Slug with symbol in profile
-- SC68 - Create Slug with paragraph text in profile
-- SC69 - Create Slug with emojis in profile
-- SC70 - Create Slug with numbers in profile
-- SC71 - Create Slug with email in profile
-- SC89 - Create Post untitled
-- SC90 - Create Post with title
-- SC91 - Create Post with title and text
-- SC92 - Create Post with title base64
+
 
 ### Escenarios con datos Aleatorios
 
