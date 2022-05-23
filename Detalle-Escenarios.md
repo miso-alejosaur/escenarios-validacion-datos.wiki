@@ -72,25 +72,26 @@
 - SC68 - Create Slug with paragraph text in profile
 - SC69 - Create Slug with emojis in profile
 - SC70 - Create Slug with numbers in profile
+- SC71 - Create Slug with email in profile
 
 ### Escenarios con datos Aleatorios
 
-- SC71 - create member  with all correct fields
-- SC72 - create member  without name
-- SC73 - create member  with Long name
-- SC74 - create member with Max long name 
-- SC75 - create member  Over max long name
-- SC76 - create member Very short name
-- SC77 - create member without email
-- SC78 - create member Very long email
-- SC79 - create member Short email
-- SC80 - create member Invalid email
-- SC81 - create member without note
-- SC82 - create member  Long note (near frontier )
-- SC83 - create member Long note (over frontier)
-- SC84 - create member without label 
-- SC85 - create member Long label (over frontier )
-- SC86 - create member Long label (near frontier )
+- SC72 - create member  with all correct fields
+- SC73 - create member  without name
+- SC74 - create member  with Long name
+- SC75 - create member with Max long name 
+- SC76 - create member  Over max long name
+- SC77 - create member Very short name
+- SC78 - create member without email
+- SC79 - create member Very long email
+- SC80 - create member Short email
+- SC81 - create member Invalid email
+- SC82 - create member without note
+- SC83 - create member  Long note (near frontier )
+- SC84 - create member Long note (over frontier)
+- SC85 - create member without label 
+- SC86 - create member Long label (over frontier )
+- SC87 - create member Long label (near frontier )
 
 
 
