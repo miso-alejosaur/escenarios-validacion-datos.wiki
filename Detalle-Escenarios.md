@@ -106,3 +106,9 @@
 - SC92 - Fill site meta without twitter description
 - SC93 - Fill site meta without facebook title
 - SC94 - Fill site meta without facebook description
+- SC95 - Fill site meta with long meta title
+- SC96 - Fill site meta with long meta description
+- SC97 - Fill site meta with long twitter title
+- SC98 - Fill site meta with long twitter description
+- SC99 - Fill site meta with long facebook title
+- SC100 - Fill site meta with long facebook description
