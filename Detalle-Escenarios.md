@@ -1,6 +1,6 @@
 ## Detalle Escenarios
 
-### Escenarios con datos A Priori
+### Escenarios con datos A Priori - Tags
 
 - SC01 - Create tag with all correct fields
 - SC02 - Create tag without name
@@ -98,25 +98,11 @@
 - SC87 - create member Long label (over frontier )
 - SC88 - create member Long label (near frontier )
 
-
-
-<!--<table>
-  <tr>
-    <th>Funcionalidad</th>
-    <th>Estrategia</th> 
-    <th>Escenario</th>
-    <th>Code</th>
-  </tr>
-  <tr>
-    <td>Login Acceso</td>
-    <td>...</td> 
-    <td>...</td>
-     <td>...</td>
-  </tr>
-  <tr>
-    <td>...</td>
-    <td>...</td> 
-    <td>...</td>
-    <td>...</td>
-  </tr>
-</table>-->
+### Escenarios con datos A Priori - Site Meta
+- SC88 - Fill site meta full
+- SC89 - Fill site meta without meta title
+- SC90 - Fill site meta without meta description
+- SC91 - Fill site meta without twitter title
+- SC92 - Fill site meta without twitter description
+- SC93 - Fill site meta without facebook title
+- SC94 - Fill site meta without facebook description
