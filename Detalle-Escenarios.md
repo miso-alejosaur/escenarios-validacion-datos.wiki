@@ -73,10 +73,10 @@
 - SC69 - Create Slug with emojis in profile
 - SC70 - Create Slug with numbers in profile
 - SC71 - Create Slug with email in profile
-- SC89 - Crear Post sin titulo
-- SC90 - Crear Post con titulo
-- SC91 - Crear Post con titulo y con texto
-- SC92 - Crear Post con titulo largo base64
+- SC89 - Create Post untitled
+- SC90 - Create Post with title
+- SC91 - Create Post with title and text
+- SC92 - Create Post with title base64
 
 ### Escenarios con datos Aleatorios
 
