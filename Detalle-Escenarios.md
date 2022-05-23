@@ -66,7 +66,6 @@
 - SC62 - Create Twitter username with symbol in profile
 - SC63 - Create Bio with symbols in profile
 - SC64 - Create Bio with long description in profile
-
 - SC65 - Create Slug with long text in profile
 - SC66 - Create Slug with short text in profile
 - SC67 - Create Slug with symbol in profile
