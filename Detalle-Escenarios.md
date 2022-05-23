@@ -61,11 +61,11 @@
 - SC57 - Profile
 - SC58 - Profile
 - SC59 - Profile
-- SC60 - Profile
-- SC61 - Profile
-- SC62 - Profile
-- SC63 - Profile
-- SC64 - Profile
+- SC60 - Create twitter username with paragraph text in profile
+- SC61 - Create twitter username with long text in profile
+- SC62 - Create twitter username with emojis in profile
+- SC63 - Create bio with emojis in profile
+- SC64 - Create bio with long description in profile
 
 <table>
   <tr>
