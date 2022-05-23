@@ -36,6 +36,36 @@
 - SC32 - Create tag with chinese twitter description
 - SC33 - Create tag with chinese facebook title
 - SC34 - Create tag with chinese facebook description
+- SC35 - Login to ghost with the correct password and username
+- SC36 - Login to ghost with empty password
+- SC37 - Login to ghost with empty username
+- SC38 - Login to ghost with the incorrect password and username
+- SC39 - Login to ghost with empty password and username
+- SC40 - Profile name random
+- SC41 - Profile
+- SC42 - Profile
+- SC43 - Profile
+- SC44 - Profile
+- SC45 - Profile
+- SC46 - Profile
+- SC47 - Profile
+- SC48 - Profile
+- SC49 - Profile
+- SC50 - Profile
+- SC51 - Profile
+- SC52 - Profile
+- SC53 - Profile
+- SC54 - Profile
+- SC55 - Profile
+- SC56 - Profile
+- SC57 - Profile
+- SC58 - Profile
+- SC59 - Profile
+- SC60 - Profile
+- SC61 - Profile
+- SC62 - Profile
+- SC63 - Profile
+- SC64 - Profile
 
 <table>
   <tr>
