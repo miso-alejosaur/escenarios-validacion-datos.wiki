@@ -41,7 +41,7 @@
 - SC37 - Login to ghost with empty username
 - SC38 - Login to ghost with the incorrect password and username
 - SC39 - Login to ghost with empty password and username
-- SC40 - Profile name random
+- SC40 - Create Profile with random name
 - SC41 - Profile
 - SC42 - Profile
 - SC43 - Profile
