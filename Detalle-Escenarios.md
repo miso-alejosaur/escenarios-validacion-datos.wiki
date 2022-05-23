@@ -41,16 +41,16 @@
 - SC37 - Login to ghost with empty username
 - SC38 - Login to ghost with the incorrect password and username
 - SC39 - Login to ghost with empty password and username
-- SC40 - Create Profile with random name
-- SC41 - Profile
-- SC42 - Profile
-- SC43 - Profile
-- SC44 - Profile
-- SC45 - Profile
-- SC46 - Profile
-- SC47 - Profile
-- SC48 - Profile
-- SC49 - Profile
+- SC40 - Create Name user random in profile
+- SC41 - Create empty Name user in profile
+- SC42 - Create Name user with numbers in profile
+- SC43 - Create Name user with long text in profile
+- SC44 - Create Name user with short text in profile
+- SC45 - Create Location with random text in profile
+- SC46 - Create Location with numbers in profile
+- SC47 - Create Location with weird text in profile
+- SC48 - Create Location with email in profile
+- SC49 - Create empty Location in profile
 - SC50 - Create Website with numbers in profile
 - SC51 - Create Website with emojis in profile
 - SC52 - Create Website with paragraph text in profile
